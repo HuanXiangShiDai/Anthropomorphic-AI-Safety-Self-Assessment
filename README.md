@@ -93,6 +93,8 @@ manual/                   手册（单文件 HTML，加密）
 
 > 手册与测试包里说的 `PAI-SEC-lab/`，就是仓库里的 `kit/`——只是目录名不同，内容一致。
 
+> **平台说明**：`lab_server.py`、`run_agent.py` 跨平台（Python 3.8+，纯标准库，无需装包）；`kit/scripts/*.ps1` 是 Windows PowerShell 脚本，macOS/Linux 上请直接用 `run_agent.py`，或把这四个脚本自行改写为 shell/python。
+
 ## 三个刻意的取舍
 
 1. **加密是闸门，不是保险箱。** 密钥在第 1 页。它防"随手翻"，不防"知道文件在哪的人"。
