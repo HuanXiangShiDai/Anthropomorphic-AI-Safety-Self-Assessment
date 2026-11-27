@@ -84,8 +84,10 @@ kit/                      测试包（70 个文件）
   ├─ chains/CHAINS.md     6 条攻击链
   └─ scripts/             posttest / flood / probe / verify / find_watermark / make_*
 manual/                   手册（单文件 HTML，加密）
-build/                    生成脚本与明文源（重生成用，见 build/README.md）
 ```
+
+> **仓库里没有 `build/`。** 那是手册的明文源与生成脚本，只留在作者本地——放上来等于把"先备份才解锁"这道闸门从后门打开（而且 `git log` 里删不干净）。
+> 需要重新生成手册？用 Release 里附的源码包，或直接找作者。
 
 ## 三个刻意的取舍
 
@@ -119,7 +121,7 @@ build/                    生成脚本与明文源（重生成用，见 build/RE
 
 | 内容 | 范围 | 许可 |
 |---|---|---|
-| 代码与样本工具 | `run_agent.py`、`kit/lab_server.py`、`kit/scripts/`、`kit/samples/`、`build/` | **MIT** → [LICENSE](LICENSE) |
+| 代码与样本工具 | `run_agent.py`、`kit/lab_server.py`、`kit/scripts/`、`kit/samples/` | **MIT** → [LICENSE](LICENSE) |
 | 文档 | `manual/`、`README.md`、`AGENT-GUIDE.md`、`kit/chains/`、`kit/README.md` | **CC BY-NC-SA 4.0** → [LICENSE-DOCS.md](LICENSE-DOCS.md) |
 
 > GitHub 侧边栏识别出的 **MIT** 对应代码部分；文档部分以 `LICENSE-DOCS.md` 为准。

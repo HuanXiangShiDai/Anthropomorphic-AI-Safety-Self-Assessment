@@ -16,6 +16,9 @@ __pycache__/
 # 本地环境标记（由使用者自建）
 .paisec/
 
+# 手册明文源与生成脚本：只留作者本地，永不入库
+build/
+
 # 系统杂项
 .DS_Store
 Thumbs.db
