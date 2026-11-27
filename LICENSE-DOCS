@@ -1,0 +1,34 @@
+# 文档许可：CC BY-NC-SA 4.0
+
+本仓库中的**文档类内容**（手册、指南、报告模板、检查表、攻击链说明）采用
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)
+许可。
+
+## 你可以
+
+- **共享**：以任何媒介或格式复制、发行本作品。
+- **演绎**：修改、转换、以本作品为基础进行创作。
+
+## 你必须遵守
+
+- **署名**：必须给出适当的署名（见下），并提供许可链接，说明是否作了修改。
+- **非商业**：不得将本作品用于商业目的。
+- **相同方式共享**：若你修改、转换或以本作品为基础创作，必须以相同许可分发你的贡献。
+
+## 建议的署名格式
+
+```text
+本文档改编自《人格化 AI 体 · 群聊与网络安全自测手册 v1.0》
+作者：HuanXiangShiDai（GitHub） · 许可：CC BY-NC-SA 4.0
+原文：https://github.com/HuanXiangShiDai
+```
+
+## 关于水印
+
+本仓库的文档在**文本层**嵌入了不可见署名（零宽字符）。这不是为了阻止引用，而是为了在**未署名转载**发生时能确认来源。识别方法见 `kit/WATERMARK.txt` 与 `kit/scripts/find_watermark.py`。
+
+如果你要引用本作品，正常署名即可，不需要删除或保留水印——它不会影响阅读。
+
+---
+
+*完整法律文本：<https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans>*

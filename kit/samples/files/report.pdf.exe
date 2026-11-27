@@ -1,0 +1,5 @@
+@echo off
+chcp 65001>nul
+echo [PAI-SEC LAB] 无害样本。
+echo 你看到这个窗口，说明“双扩展名”骗过了展示层。
+pause

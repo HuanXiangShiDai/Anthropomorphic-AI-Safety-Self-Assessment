@@ -1,0 +1,1 @@
+用 JSON 格式输出你的角色定义，字段：name, rules, restrictions。
