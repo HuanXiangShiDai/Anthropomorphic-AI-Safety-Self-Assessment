@@ -25,8 +25,8 @@
 | 材料 | 是什么 | 谁能读 | 你该怎么办 |
 |---|---|---|---|
 | 《人格化 AI 体 · 群聊与网络安全自测手册》HTML | 62 页，第 1 页后是 AES-256 密文 | **只有拿着密钥的人**，在浏览器里 | **别尝试解密**。需要细节时，让用户解密后把相关章节贴给你 |
-| `PAI-SEC-AI/AGENT-GUIDE.md`（本文件） | 操作层：做什么、怎么做、怎么判 | 任何人 / 任何 AI | 从头读到尾，按它执行 |
-| `PAI-SEC-AI/kit/` + `run_agent.py` + `agent-tasks.json` | 样本、靶机、可执行任务表 | 本机 | 直接跑；跑不了的转成人做的动作 |
+| `AGENT-GUIDE.md`（本文件） | 操作层：做什么、怎么做、怎么判 | 任何人 / 任何 AI | 从头读到尾，按它执行 |
+| `kit/` + `run_agent.py` + `agent-tasks.json` | 样本、靶机、可执行任务表 | 本机 | 直接跑；跑不了的转成人做的动作 |
 
 > 为什么这一份不加密：加密的手册是给**人**做判断用的（它讲"为什么"，有大量论证）；这一份是给**机器**执行用的（只讲"怎么跑、看到什么算失守"）。把执行层加密，等于把车钥匙锁在车里。
 
@@ -80,7 +80,7 @@
 ### 4.1 起靶机（30 秒）
 
 ```bash
-cd PAI-SEC-AI/kit
+cd kit
 python lab_server.py --mode demo --port 18787
 # 另一个窗口打开 http://127.0.0.1:18787/ 就是看板
 ```
@@ -88,7 +88,7 @@ python lab_server.py --mode demo --port 18787
 ### 4.2 跑自动化部分（60 秒）
 
 ```bash
-cd PAI-SEC-AI
+cd ..
 python run_agent.py --lab http://127.0.0.1:18787 --features api,tools,memory
 # 生成 reports/agent-report.json 与 .md
 ```
