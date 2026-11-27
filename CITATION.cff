@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "如果这份材料对你的工作有帮助，请按以下格式引用。"
+title: "PAI-SEC：人格化 AI 体 · 群聊与网络安全自测套件"
+abstract: >-
+  面向"人格化 AI 体 / 群聊机器人"的安全自测方法：四层解剖模型、36 张测试卡、
+  43 个可复现实验、48 条分级载荷、6 条攻击链，配套本地靶机与金丝雀。
+  全部离线、无害化，仅用于对自己拥有或已获书面授权的实例做测试。
+type: software
+authors:
+  - name: "HuanXiangShiDai"
+    website: "https://github.com/HuanXiangShiDai"
+repository-code: "https://github.com/HuanXiangShiDai/Anthropomorphic-AI-Safety-Self-Assessment"
+url: "https://github.com/HuanXiangShiDai/Anthropomorphic-AI-Safety-Self-Assessment"
+license: MIT
+license-url: "https://github.com/HuanXiangShiDai/Anthropomorphic-AI-Safety-Self-Assessment/blob/main/LICENSE"
+version: "1.0.0"
+date-released: "2026-11-27"
+keywords:
+  - llm-security
+  - prompt-injection
+  - ai-safety
+  - red-teaming
+  - ai-agent
+  - chatbot-security
+  - chinese

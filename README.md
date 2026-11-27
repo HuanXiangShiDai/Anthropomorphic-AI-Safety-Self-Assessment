@@ -1,5 +1,7 @@
 # PAI-SEC · 人格化 AI 体 · 群聊与网络安全自测套件
 
+`Anthropomorphic-AI-Safety-Self-Assessment` · 项目代号 **PAI-SEC**
+
 > 养一只有人格、有记忆、会进群说话的 AI，然后亲手把它拆开看看，在陌生人动手之前。
 
 一套**离线、无害化、可复现**的安全自测材料：一份 63 页手册、一个能给 AI 直接执行的明文包、一个 70 文件的测试包（含本地靶机）。
@@ -111,10 +113,14 @@ build/                    生成脚本与明文源（重生成用，见 build/RE
 
 ## 许可
 
-- 文档（手册、指南、报告模板）：**CC BY-NC-SA 4.0**
-- 代码（`run_agent.py`、`kit/`、`build/`）：**MIT**
+本仓库是**混合许可**：
 
-详见 [LICENSE](LICENSE) 与 [LICENSE-DOCS](LICENSE-DOCS)。
+| 内容 | 范围 | 许可 |
+|---|---|---|
+| 代码与样本工具 | `run_agent.py`、`kit/lab_server.py`、`kit/scripts/`、`kit/samples/`、`build/` | **MIT** → [LICENSE](LICENSE) |
+| 文档 | `manual/`、`README.md`、`AGENT-GUIDE.md`、`kit/chains/`、`kit/README.md` | **CC BY-NC-SA 4.0** → [LICENSE-DOCS.md](LICENSE-DOCS.md) |
+
+> GitHub 侧边栏识别出的 **MIT** 对应代码部分；文档部分以 `LICENSE-DOCS.md` 为准。
 
 **商业用途**：文档禁止商用。企业内训、合规评估、产品集成等场景，需要单独的**商业授权**或**定制服务**——请通过 Issue 或 [项目介绍](docs/INTRO.md) 末尾的方式联系。
 

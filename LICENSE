@@ -1,14 +1,3 @@
-# 许可说明（双许可）
-
-本仓库包含两类内容，采用两种许可：
-
-| 内容 | 范围 | 许可 |
-|---|---|---|
-| **文档** | `manual/`、`00-START-HERE.md`、`AGENT-GUIDE.md`、`README.md`、`kit/README.md`、`kit/WATERMARK.txt`、`kit/chains/`、`kit/checklists/`、`kit/samples/web/` | CC BY-NC-SA 4.0（见 [LICENSE-DOCS](LICENSE-DOCS)） |
-| **代码与样本工具** | `run_agent.py`、`agent-tasks.json`、`kit/lab_server.py`、`kit/scripts/`、`kit/samples/payloads/`、`kit/samples/text/`、`kit/samples/images/`、`kit/samples/files/`、`kit/canary/`、`build/` | MIT（正文如下） |
-
----
-
 MIT License
 
 Copyright (c) 2026 HuanXiangShiDai

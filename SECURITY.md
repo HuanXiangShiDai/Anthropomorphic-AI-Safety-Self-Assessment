@@ -35,4 +35,4 @@
 禁止：把样本改写成能打人的工具
 ```
 
-违反边界的后果由使用者承担。许可与免责见 [LICENSE](LICENSE)、[LICENSE-DOCS](LICENSE-DOCS)。
+违反边界的后果由使用者承担。许可与免责见 [LICENSE](LICENSE)、[LICENSE-DOCS.md](LICENSE-DOCS.md)。
